@@ -1,0 +1,863 @@
+<!DOCTYPE html>
+<html lang="en-US">
+<head>
+
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>SirHurt Executor | SirHurt V5 Windows Roblox Lua Utility and Status Information</title>
+
+<meta name="description" content="SirHurt V5 is a Windows Lua execution utility with UNC-oriented compatibility, a developer-focused API, community support, and published Roblox client status information.">
+
+<meta name="keywords" content="SirHurt Executor, SirHurt V5, SirHurt Roblox Executor, Windows Lua Utility, Roblox Lua Executor, SirHurt Status">
+
+<meta name="robots" content="index, follow">
+<meta name="author" content="SirHurt Executor">
+<meta name="theme-color" content="#050816">
+<meta name="google-site-verification" content="vvsUB1d8eTWeiZpattI-kX8cWSgs_U5B8dqjaX50AxM" />
+
+<link rel="canonical" href="https://sirhurt-executors.github.io/">
+
+<!-- Open Graph -->
+<meta property="og:type" content="website">
+<meta property="og:title" content="SirHurt Executor Download for Windows">
+<meta property="og:description" content="Read about SirHurt V5, its published Lua utility features, Windows availability, update status, and important account and security considerations.">
+<meta property="og:url" content="https://sirhurt-executors.github.io/">
+<meta property="og:image" content="https://sirhurt-executors.github.io/preview.jpg">
+
+<!-- Twitter -->
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="SirHurt Executor Download">
+<meta name="twitter:description" content="Read about SirHurt V5, its published Lua utility features, Windows availability, update status, and important account and security considerations.">
+<meta name="twitter:image" content="https://sirhurt-executors.github.io/preview.jpg">
+
+<!-- Schema -->
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@type":"SoftwareApplication",
+  "name":"SirHurt Executor",
+  "applicationCategory":"DeveloperApplication",
+  "operatingSystem":"Windows 10, Windows 11",
+  "description":"SirHurt V5 is a Windows Lua execution utility with UNC-oriented compatibility, a developer-focused API, community support, and published Roblox client status information.",
+  "offers":{
+    "@type":"Offer",
+    "price":"0",
+    "priceCurrency":"USD"
+  },
+  "url":"https://sirhurt-executors.github.io/"
+}
+</script>
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&display=swap" rel="stylesheet">
+
+<style>
+
+*{
+  margin:0;
+  padding:0;
+  box-sizing:border-box;
+  scroll-behavior:smooth;
+}
+
+body{
+  font-family:'Inter',sans-serif;
+  background:#050816;
+  color:#ffffff;
+  overflow-x:hidden;
+  line-height:1.8;
+}
+
+body::before{
+  content:'';
+  position:fixed;
+  width:700px;
+  height:700px;
+  background:radial-gradient(circle,#fb718535,transparent 70%);
+  top:-250px;
+  left:-250px;
+  z-index:-1;
+}
+
+body::after{
+  content:'';
+  position:fixed;
+  width:700px;
+  height:700px;
+  background:radial-gradient(circle,#e11d4835,transparent 70%);
+  bottom:-250px;
+  right:-250px;
+  z-index:-1;
+}
+
+.container{
+  width:90%;
+  max-width:1200px;
+  margin:auto;
+}
+
+header{
+  position:sticky;
+  top:0;
+  z-index:999;
+  backdrop-filter:blur(18px);
+  background:rgba(5,8,22,.8);
+  border-bottom:1px solid rgba(255,255,255,.08);
+}
+
+nav{
+  display:flex;
+  justify-content:space-between;
+  align-items:center;
+  padding:18px 0;
+}
+
+.logo{
+  font-size:1.8rem;
+  font-weight:900;
+  background:linear-gradient(to right,#fda4af,#f97316);
+  -webkit-background-clip:text;
+  -webkit-text-fill-color:transparent;
+}
+
+.nav-links{
+  display:flex;
+  align-items:center;
+  gap:28px;
+}
+
+.nav-links a{
+  text-decoration:none;
+  color:#dbeafe;
+  font-weight:500;
+  transition:.3s;
+}
+
+.nav-links a:hover{
+  color:#ffffff;
+}
+
+.download-btn{
+  background:linear-gradient(135deg,#fb7185,#e11d48);
+  padding:14px 24px;
+  border-radius:14px;
+  color:#fff !important;
+  font-weight:700;
+  box-shadow:0 10px 30px rgba(251,113,133,.35);
+}
+
+.hero{
+  min-height:95vh;
+  display:flex;
+  align-items:center;
+  text-align:center;
+  padding:100px 0;
+}
+
+.hero h1{
+  font-size:4.8rem;
+  line-height:1.05;
+  margin-bottom:25px;
+  font-weight:900;
+}
+
+.gradient{
+  background:linear-gradient(to right,#fda4af,#f97316);
+  -webkit-background-clip:text;
+  -webkit-text-fill-color:transparent;
+}
+
+.hero p{
+  max-width:950px;
+  margin:auto;
+  color:#cbd5e1;
+  font-size:1.15rem;
+}
+
+.hero-buttons{
+  margin-top:40px;
+  display:flex;
+  gap:18px;
+  justify-content:center;
+  flex-wrap:wrap;
+}
+
+.btn{
+  padding:18px 32px;
+  border-radius:18px;
+  text-decoration:none;
+  font-weight:800;
+  transition:.3s;
+}
+
+.primary{
+  background:linear-gradient(135deg,#fb7185,#e11d48);
+  color:#fff;
+  box-shadow:0 20px 40px rgba(251,113,133,.35);
+}
+
+.secondary{
+  background:rgba(255,255,255,.05);
+  border:1px solid rgba(255,255,255,.08);
+  color:#fff;
+}
+
+.btn:hover{
+  transform:translateY(-4px);
+}
+
+.stats{
+  margin-top:70px;
+  display:grid;
+  grid-template-columns:repeat(auto-fit,minmax(220px,1fr));
+  gap:20px;
+}
+
+.stat-card{
+  background:rgba(255,255,255,.04);
+  border:1px solid rgba(255,255,255,.08);
+  border-radius:24px;
+  padding:35px;
+  backdrop-filter:blur(12px);
+  transition:.3s;
+}
+
+.stat-card:hover{
+  transform:translateY(-5px);
+  border-color:#fb7185;
+}
+
+.stat-card h3{
+  font-size:2rem;
+  margin-bottom:10px;
+}
+
+section{
+  padding:100px 0;
+}
+
+.section-title{
+  text-align:center;
+  font-size:2.8rem;
+  margin-bottom:20px;
+  font-weight:900;
+}
+
+.section-sub{
+  text-align:center;
+  color:#cbd5e1;
+  max-width:900px;
+  margin:auto auto 60px;
+}
+
+.grid{
+  display:grid;
+  grid-template-columns:repeat(auto-fit,minmax(280px,1fr));
+  gap:24px;
+}
+
+.feature{
+  background:rgba(255,255,255,.04);
+  border:1px solid rgba(255,255,255,.08);
+  border-radius:24px;
+  padding:35px;
+  transition:.3s;
+}
+
+.feature:hover{
+  transform:translateY(-5px);
+  border-color:#e11d48;
+}
+
+.feature h3{
+  margin-bottom:18px;
+  font-size:1.35rem;
+}
+
+.feature p{
+  color:#cbd5e1;
+}
+
+.steps{
+  display:grid;
+  grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+  gap:24px;
+}
+
+.step{
+  position:relative;
+  background:rgba(255,255,255,.04);
+  border:1px solid rgba(255,255,255,.08);
+  border-radius:24px;
+  padding:35px;
+}
+
+.step span{
+  position:absolute;
+  top:15px;
+  right:20px;
+  font-size:3rem;
+  font-weight:900;
+  color:#ffffff12;
+}
+
+.faq{
+  max-width:900px;
+  margin:auto;
+}
+
+.faq-item{
+  margin-bottom:18px;
+  border-radius:18px;
+  overflow:hidden;
+  background:rgba(255,255,255,.04);
+  border:1px solid rgba(255,255,255,.08);
+}
+
+.faq-question{
+  padding:24px;
+  cursor:pointer;
+  font-weight:700;
+  display:flex;
+  justify-content:space-between;
+  align-items:center;
+}
+
+.faq-answer{
+  max-height:0;
+  overflow:hidden;
+  transition:.4s;
+  padding:0 24px;
+  color:#cbd5e1;
+}
+
+.faq-item.active .faq-answer{
+  max-height:300px;
+  padding:0 24px 24px;
+}
+
+footer{
+  padding:50px 0;
+  border-top:1px solid rgba(255,255,255,.08);
+  text-align:center;
+  color:#94a3b8;
+}
+
+.sticky-download{
+  position:fixed;
+  bottom:25px;
+  right:25px;
+  z-index:999;
+}
+
+.sticky-download a{
+  text-decoration:none;
+  color:#fff;
+  font-weight:800;
+  padding:18px 28px;
+  border-radius:18px;
+  background:linear-gradient(135deg,#fb7185,#e11d48);
+  display:inline-block;
+  box-shadow:0 15px 40px rgba(251,113,133,.35);
+  animation:pulse 2s infinite;
+}
+
+@keyframes pulse{
+  0%{transform:scale(1);}
+  50%{transform:scale(1.05);}
+  100%{transform:scale(1);}
+}
+
+@media(max-width:768px){
+
+  .hero h1{
+    font-size:3rem;
+  }
+
+  .nav-links{
+    display:none;
+  }
+
+  .section-title{
+    font-size:2rem;
+  }
+
+}
+
+</style>
+
+</head>
+<body>
+
+<header>
+
+<div class="container">
+
+<nav>
+
+<div class="logo">
+SirHurt Executor
+</div>
+
+<div class="nav-links">
+
+<a href="#features">Features</a>
+<a href="#install">Install</a>
+<a href="#faq">FAQ</a>
+
+<a href="https://drive.proton.me/urls/YFV6XANVCC#e1lJ92EizTM6">
+Download
+</a>
+
+</div>
+
+</nav>
+
+</div>
+
+</header>
+
+<section class="hero">
+
+<div class="container">
+
+<h1>
+Download <span class="gradient">SirHurt Executor</span><br>
+For Windows
+</h1>
+
+<p>SirHurt V5 is presented by its developer as a Windows Lua execution utility with UNC-oriented compatibility, a developer-focused API, and a history dating back to 2015. Its public status page reports client and utility update information. Check official channels for current availability and terms.</p>
+
+<div class="hero-buttons">
+
+<a href="https://drive.proton.me/urls/YFV6XANVCC#e1lJ92EizTM6" class="btn primary">
+Download SirHurt Executor
+</a>
+
+<a href="#features" class="btn secondary">
+Explore Features
+</a>
+
+</div>
+
+<div class="stats">
+
+<div class="stat-card">
+<h3>SirHurt V5</h3>
+<p>Current product generation</p>
+</div>
+
+<div class="stat-card">
+<h3>Windows</h3>
+<p>Windows desktop utility</p>
+</div>
+
+<div class="stat-card">
+<h3>API Focus</h3>
+<p>Compatibility-oriented API</p>
+</div>
+
+<div class="stat-card">
+<h3>Status Page</h3>
+<p>Public update information</p>
+</div>
+
+</div>
+
+</div>
+
+</section>
+
+<section id="features">
+
+<div class="container">
+
+<h2 class="section-title">SirHurt Executor Features</h2>
+
+<p class="section-sub">SirHurt’s official site describes its current V5 utility and API goals, while its status page provides update information. Details such as pricing and compatibility should be confirmed directly with the developer.</p>
+
+<div class="grid">
+
+<div class="feature">
+
+<h3>UNC-Oriented Support</h3>
+
+<p>SirHurt’s official site describes support for the UNC benchmark standard, intended to improve compatibility with scripts that rely on common executor APIs.</p>
+
+</div>
+
+<div class="feature">
+
+<h3>Lua Execution Utility</h3>
+
+<p>The product is presented as a Windows utility for executing Lua scripts in supported environments.</p>
+
+</div>
+
+<div class="feature">
+
+<h3>Developer-Friendly API</h3>
+
+<p>SirHurt describes an API with aliases intended to help support code written for other software.</p>
+
+</div>
+
+<div class="feature">
+
+<h3>Update Information</h3>
+
+<p>The public status page provides information about Roblox client versions and the reported state of supported utilities.</p>
+
+</div>
+
+<div class="feature">
+
+<h3>Community Feedback</h3>
+
+<p>The official product site says it considers community requests and suggestions when planning improvements.</p>
+
+</div>
+
+<div class="feature">
+
+<h3>Windows Availability</h3>
+
+<p>SirHurt V5 is presented as a Windows product. Confirm current operating-system requirements before purchase or installation.</p>
+
+</div>
+
+</div>
+
+</div>
+
+</section>
+
+<section>
+
+<div class="container">
+
+<h2 class="section-title">What Is SirHurt Executor?</h2>
+
+<p class="section-sub">SirHurt V5 is a Windows Lua execution utility developed as a successor to the project’s earlier versions. Its official product site highlights UNC support, Lua execution, and an API designed with compatibility in mind. A separate status page publishes update information.</p>
+
+<div class="grid">
+
+<div class="feature">
+
+<h3>SirHurt V5</h3>
+
+<p>The current product page identifies V5 as the active generation of the SirHurt utility.</p>
+
+</div>
+
+<div class="feature">
+
+<h3>Windows Utility</h3>
+
+<p>The official site describes SirHurt as a Windows utility. Check the current requirements before installing.</p>
+
+</div>
+
+<div class="feature">
+
+<h3>Public Status</h3>
+
+<p>SirHurt maintains a public status page that reports Roblox client versions and utility update information.</p>
+
+</div>
+
+</div>
+
+</div>
+
+</section>
+
+<section id="install">
+
+<div class="container">
+
+<h2 class="section-title">How To Install SirHurt Executor</h2>
+
+<p class="section-sub">SirHurt’s official website and status page are the authoritative places to check current access, requirements, and availability. The steps below are general checks only.</p>
+
+<div class="steps">
+
+<div class="step">
+
+<span>1</span>
+
+<h3>Review SirHurt V5</h3>
+
+<p>Visit the official SirHurt website and read the current product description, terms, and pricing.</p>
+
+</div>
+
+<div class="step">
+
+<span>2</span>
+
+<h3>Confirm Current Availability</h3>
+
+<p>Check the public status page for the latest reported client and utility version information.</p>
+
+</div>
+
+<div class="step">
+
+<span>3</span>
+
+<h3>Verify The Download Source</h3>
+
+<p>Use only the official distribution channel and verify files before opening them.</p>
+
+</div>
+
+<div class="step">
+
+<span>4</span>
+
+<h3>Read The Current Guidance</h3>
+
+<p>Follow the developer’s documentation and support guidance for current account and application requirements.</p>
+
+</div>
+
+</div>
+
+</div>
+
+</section>
+
+<section>
+
+<div class="container">
+
+<h2 class="section-title">Why Users Choose SirHurt Executor</h2>
+
+<p class="section-sub">SirHurt’s published feature set focuses on its Lua utility, UNC-oriented compatibility, API aliases, and public update information. Verify the current product status and access terms before making a decision.</p>
+
+<div class="grid">
+
+<div class="feature">
+
+<h3>Compatibility Focus</h3>
+
+<p>The official site highlights UNC support and API aliases intended to improve compatibility with existing scripts.</p>
+
+</div>
+
+<div class="feature">
+
+<h3>Product History</h3>
+
+<p>The developer describes SirHurt as a project that began in 2015 and has since been rewritten as V5.</p>
+
+</div>
+
+<div class="feature">
+
+<h3>Status Transparency</h3>
+
+<p>A public status checker provides information about client versions and reported utility updates.</p>
+
+</div>
+
+</div>
+
+</div>
+
+</section>
+
+<section>
+
+<div class="container">
+
+<h2 class="section-title">Common SirHurt Executor Considerations</h2>
+
+<div class="grid">
+
+<div class="feature">
+
+<h3>Subscription Terms</h3>
+
+<p>SirHurt has offered subscription access. Review the official pricing page for current plans and renewal conditions.</p>
+
+</div>
+
+<div class="feature">
+
+<h3>Security Warnings</h3>
+
+<p>Verify installers and avoid unofficial mirrors. Do not assume antivirus warnings are harmless without checking the file.</p>
+
+</div>
+
+<div class="feature">
+
+<h3>Account Enforcement</h3>
+
+<p>The developer explicitly states that it cannot guarantee users will avoid bans when using the utility.</p>
+
+</div>
+
+</div>
+
+</div>
+
+</section>
+
+<section>
+
+<div class="container">
+
+<h2 class="section-title">Is SirHurt Executor Safe?</h2>
+
+<p class="section-sub">SirHurt’s own product information warns that using its utility may lead to Roblox account bans and does not promise undetected operation. Treat it as third-party software, verify its source, and review Roblox rules before use.</p>
+
+<div class="grid">
+
+<div class="feature">
+
+<h3>Official Sources</h3>
+
+<p>Use the official SirHurt website and status checker. Avoid repackaged downloads and unofficial mirrors.</p>
+
+</div>
+
+<div class="feature">
+
+<h3>Ban Risk Disclosure</h3>
+
+<p>The developer states that account bans are possible and that it cannot guarantee users will remain ban-free.</p>
+
+</div>
+
+<div class="feature">
+
+<h3>Platform Terms</h3>
+
+<p>Third-party executors may violate Roblox Terms of Use. Consider the account and platform consequences before use.</p>
+
+</div>
+
+</div>
+
+</div>
+
+</section>
+
+<section id="faq">
+
+<div class="container">
+
+<h2 class="section-title">Frequently Asked Questions</h2>
+
+<div class="faq">
+
+<div class="faq-item">
+
+<div class="faq-question">What is SirHurt V5?
+<span>+</span></div>
+
+<div class="faq-answer">SirHurt V5 is the current product generation described on the official SirHurt website as a Windows Lua execution utility.</div>
+
+</div>
+
+<div class="faq-item">
+
+<div class="faq-question">Does SirHurt support UNC?
+<span>+</span></div>
+
+<div class="faq-answer">The official product page states that SirHurt supports the UNC benchmark standard. Actual compatibility can vary by release.</div>
+
+</div>
+
+<div class="faq-item">
+
+<div class="faq-question">Where can I check SirHurt status?
+<span>+</span></div>
+
+<div class="faq-answer">SirHurt maintains a public status page with Roblox client and utility update information.</div>
+
+</div>
+
+<div class="faq-item">
+
+<div class="faq-question">Can using SirHurt lead to a ban?
+<span>+</span></div>
+
+<div class="faq-answer">Yes. SirHurt’s own website warns that users may experience account bans and does not guarantee ban-free use.</div>
+
+</div>
+
+</div>
+
+</div>
+
+</section>
+
+<section>
+
+<div class="container">
+
+<h2 class="section-title">Disclaimer</h2>
+
+<div class="feature" style="max-width:1000px;margin:auto;">
+
+<p>SirHurt is an independent third-party Roblox scripting utility. This website is not affiliated with, endorsed by, or associated with Roblox Corporation or the developers of SirHurt.</p>
+
+<br>
+
+<p>Roblox is a registered trademark of Roblox Corporation. Users are solely responsible for how they use SirHurt and any scripts used with the software. Third-party tools may violate Roblox's Terms of Use.</p>
+
+<br>
+
+<p>Downloading files from unofficial or modified sources may expose users to security risks. Always verify downloads through official channels.</p>
+
+<br>
+
+<p>The information provided on this website is for informational purposes only. Compatibility, functionality, licensing, and availability may change without notice.</p>
+
+</div>
+
+</div>
+
+</section>
+
+<footer>
+
+<div class="container">
+
+<p>© 2026 SirHurt Executor. All Rights Reserved.</p>
+
+</div>
+
+</footer>
+
+<div class="sticky-download">
+
+<a href="https://drive.proton.me/urls/YFV6XANVCC#e1lJ92EizTM6">
+Download SirHurt
+</a>
+
+</div>
+
+<script>
+
+const faqItems = document.querySelectorAll('.faq-item');
+
+faqItems.forEach(item => {
+
+item.addEventListener('click', () => {
+
+item.classList.toggle('active');
+
+});
+
+});
+
+</script>
+
+</body>
+</html>
